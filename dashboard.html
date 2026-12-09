@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Dashboard – FitHome</title>
+  <meta name="description" content="Save favorite exercises and meal suggestions, view completed activities, and monitor your personal wellness habits.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🌿</span>
+        FitHome
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="exercises.html">Exercises</a></li>
+        <li><a href="nutrition.html">Nutrition</a></li>
+        <li><a href="meals.html">Meal Ideas</a></li>
+        <li><a href="planner.html">Workout Planner</a></li>
+        <li><a href="wellness.html">Wellness Tips</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="page-header">
+        <h1>Your Dashboard</h1>
+        <p>Track favorites and completed planner sessions. Data is stored locally in your browser — no account required.</p>
+      </div>
+
+      <div class="dashboard-grid">
+        <div class="stat-card">
+          <div class="stat-value" id="stat-favorites">0</div>
+          <div class="stat-label">Saved Favorites</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="stat-completed">0</div>
+          <div class="stat-label">Planner Sessions Completed</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">🌿</div>
+          <div class="stat-label">Keep showing up</div>
+        </div>
+      </div>
+
+      <div class="content-block mt-2" style="margin-top: 2rem;">
+        <h2>Your Favorites</h2>
+        <ul class="fav-list" id="favorites-list">
+          <li style="color: var(--text-muted)">No favorites yet. Explore workouts and meals!</li>
+        </ul>
+        <div class="flex-center mt-2">
+          <a href="exercises.html" class="btn btn-sm btn-accent">Browse Exercises</a>
+          <a href="meals.html" class="btn btn-sm btn-accent">Browse Meals</a>
+        </div>
+      </div>
+
+      <div class="content-block">
+        <h2>Quick Links</h2>
+        <div class="feature-grid">
+          <a href="planner.html" class="feature-card" style="text-decoration: none;">
+            <div class="feature-icon">📅</div>
+            <h3>Workout Planner</h3>
+            <p>Check off this week’s sessions</p>
+          </a>
+          <a href="exercises.html" class="feature-card" style="text-decoration: none;">
+            <div class="feature-icon">🏃</div>
+            <h3>Home Exercises</h3>
+            <p>Find and save new routines</p>
+          </a>
+          <a href="meals.html" class="feature-card" style="text-decoration: none;">
+            <div class="feature-icon">🥗</div>
+            <h3>Meal Ideas</h3>
+            <p>Save recipes you like</p>
+          </a>
+          <a href="wellness.html" class="feature-card" style="text-decoration: none;">
+            <div class="feature-icon">🧘</div>
+            <h3>Wellness Tips</h3>
+            <p>Sleep, stress & habits</p>
+          </a>
+        </div>
+      </div>
+
+      <div class="content-block">
+        <h2>About This Dashboard</h2>
+        <p style="color: var(--text-muted);">
+          FitHome currently runs entirely in your browser. Favorites and planner checkboxes are saved using localStorage.
+          Clearing your browser data will reset them. In a full production version, these would sync to a user account.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <h3>🌿 FitHome</h3>
+        <p>Your free hub for home workouts, nutrition education, and wellness tips.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="exercises.html">Home Exercises</a></li>
+          <li><a href="nutrition.html">Proper Nutrition</a></li>
+          <li><a href="meals.html">Meal Suggestions</a></li>
+          <li><a href="planner.html">Workout Planner</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Account</h4>
+        <ul>
+          <li><a href="dashboard.html">User Dashboard</a></li>
+          <li><a href="admin.html">Admin Dashboard</a></li>
+          <li><a href="wellness.html">Wellness Tips</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 FitHome. Educational platform for healthy living at home.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

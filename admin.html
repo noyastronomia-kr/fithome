@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard – FitHome</title>
+  <meta name="description" content="Manage workout routines, nutrition articles, meal suggestions, and other website content.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🌿</span>
+        FitHome
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="exercises.html">Exercises</a></li>
+        <li><a href="nutrition.html">Nutrition</a></li>
+        <li><a href="meals.html">Meal Ideas</a></li>
+        <li><a href="planner.html">Workout Planner</a></li>
+        <li><a href="wellness.html">Wellness Tips</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="page-header">
+        <h1>Admin Dashboard</h1>
+        <p>Demo content management. In a full version this would connect to a database and require authentication.</p>
+      </div>
+
+      <div class="content-block">
+        <h2>Add New Content</h2>
+        <div class="form-group">
+          <label for="admin-name">Name / Title</label>
+          <input type="text" id="admin-name" placeholder="e.g. Advanced Core Circuit">
+        </div>
+        <div class="form-group">
+          <label for="admin-category">Category</label>
+          <select id="admin-category">
+            <option value="Exercise">Exercise</option>
+            <option value="Meal">Meal Suggestion</option>
+            <option value="Nutrition Article">Nutrition Article</option>
+            <option value="Wellness Tip">Wellness Tip</option>
+          </select>
+        </div>
+        <button class="btn btn-accent" onclick="addAdminItem()">Add Item</button>
+      </div>
+
+      <div class="content-block">
+        <h2>Current Content (Demo)</h2>
+        <div style="overflow-x: auto;">
+          <table class="admin-table" id="admin-content-table">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Category</th>
+                <th>Date Added</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Full Body Starter</td>
+                <td>Exercise</td>
+                <td>2026-01-15</td>
+                <td class="admin-actions">
+                  <button class="btn btn-sm btn-accent" onclick="this.closest('tr').remove()">Delete</button>
+                </td>
+              </tr>
+              <tr>
+                <td>Overnight Oats</td>
+                <td>Meal</td>
+                <td>2026-01-15</td>
+                <td class="admin-actions">
+                  <button class="btn btn-sm btn-accent" onclick="this.closest('tr').remove()">Delete</button>
+                </td>
+              </tr>
+              <tr>
+                <td>Balanced Plate Guide</td>
+                <td>Nutrition Article</td>
+                <td>2026-01-20</td>
+                <td class="admin-actions">
+                  <button class="btn btn-sm btn-accent" onclick="this.closest('tr').remove()">Delete</button>
+                </td>
+              </tr>
+              <tr>
+                <td>Core & Cardio Blast</td>
+                <td>Exercise</td>
+                <td>2026-02-01</td>
+                <td class="admin-actions">
+                  <button class="btn btn-sm btn-accent" onclick="this.closest('tr').remove()">Delete</button>
+                </td>
+              </tr>
+              <tr>
+                <td>Chickpea Salad Wrap</td>
+                <td>Meal</td>
+                <td>2026-02-05</td>
+                <td class="admin-actions">
+                  <button class="btn btn-sm btn-accent" onclick="this.closest('tr').remove()">Delete</button>
+                </td>
+              </tr>
+              <tr>
+                <td>Sleep Priority Tips</td>
+                <td>Wellness Tip</td>
+                <td>2026-02-10</td>
+                <td class="admin-actions">
+                  <button class="btn btn-sm btn-accent" onclick="this.closest('tr').remove()">Delete</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="content-block">
+        <h2>Admin Notes</h2>
+        <ul>
+          <li>This is a front-end demonstration only. Changes are not persisted after page refresh.</li>
+          <li>A production admin panel would use authentication, a database (e.g. MySQL with PHP or a modern stack), and proper CRUD operations.</li>
+          <li>Suggested stack from the proposal: HTML/CSS/JS front-end, with XAMPP (Apache + MySQL + PHP) for backend if expanding later.</li>
+          <li>SEO best practices (unique titles, meta descriptions, image ALT text, sitemap) are already applied across public pages.</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <h3>🌿 FitHome</h3>
+        <p>Your free hub for home workouts, nutrition education, and wellness tips.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="exercises.html">Home Exercises</a></li>
+          <li><a href="nutrition.html">Proper Nutrition</a></li>
+          <li><a href="meals.html">Meal Suggestions</a></li>
+          <li><a href="planner.html">Workout Planner</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Account</h4>
+        <ul>
+          <li><a href="dashboard.html">User Dashboard</a></li>
+          <li><a href="admin.html">Admin Dashboard</a></li>
+          <li><a href="wellness.html">Wellness Tips</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 FitHome. Educational platform for healthy living at home.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

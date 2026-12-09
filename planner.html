@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weekly Home Workout Planner – Schedule Routines & Exercises | FitHome</title>
+  <meta name="description" content="Plan your workout week. Add routines and exercises from the FitHome library to the dates you choose, track completed sessions, and stay consistent without a gym.">
+  <meta name="keywords" content="workout planner, weekly exercise schedule, home workout plan, beginner fitness plan, exercise schedule">
+  <meta name="author" content="FitHome">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://fithome.example.com/planner.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Weekly Home Workout Planner | FitHome">
+  <meta property="og:description" content="Schedule routines and exercises on the dates you choose and track your week.">
+  <meta property="og:url" content="https://fithome.example.com/planner.html">
+  <meta property="og:site_name" content="FitHome">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Workout Planner | FitHome">
+  <meta name="twitter:description" content="Plan home workouts by date using routines and exercises from the library.">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Workout Planner",
+    "description": "Schedule home workout routines and exercises by date and track completed sessions.",
+    "url": "https://fithome.example.com/planner.html",
+    "isPartOf": { "@type": "WebSite", "name": "FitHome", "url": "https://fithome.example.com/" }
+  }
+  </script>
+</head>
+<body class="planner-page">
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🌿</span>
+        FitHome
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="exercises.html">Exercises</a></li>
+        <li><a href="nutrition.html">Nutrition</a></li>
+        <li><a href="meals.html">Meal Ideas</a></li>
+        <li><a href="planner.html">Workout Planner</a></li>
+        <li><a href="wellness.html">Wellness Tips</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="pl-app">
+      <div class="pl-top">
+        <div>
+          <h1>Workout Planner</h1>
+          <p>Plan your week with routines and exercises from the library.</p>
+        </div>
+        <div class="pl-weeknav">
+          <button type="button" data-nav="-1" aria-label="Previous week">‹</button>
+          <button type="button" id="pl-label" data-today title="Jump to this week"></button>
+          <button type="button" data-nav="1" aria-label="Next week">›</button>
+        </div>
+        <div class="pl-actions">
+          <button type="button" class="pl-primary" data-add="sel">+ Add session</button>
+          <div class="pl-seg" role="group" aria-label="View">
+            <button type="button" data-view="week" aria-pressed="true">Week</button>
+            <button type="button" data-view="list" aria-pressed="false">List</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pl-layout">
+        <section id="pl-cal" class="pl-cal" aria-label="Weekly schedule"></section>
+
+        <aside class="pl-side">
+          <section class="pl-panel">
+            <h2>Weekly summary</h2>
+            <div class="pl-sum">
+              <div class="pl-ring" id="sum-ring"><span></span></div>
+              <div><div class="pl-big" id="sum-count">0 / 0</div><div class="pl-muted">Sessions completed</div></div>
+            </div>
+            <dl class="pl-stats">
+              <div><dt>Planned time</dt><dd id="sum-plan">0 min</dd></div>
+              <div><dt>Time completed</dt><dd id="sum-done">0 min</dd></div>
+              <div><dt>Active days</dt><dd id="sum-days">0</dd></div>
+            </dl>
+            <div class="pl-goal">
+              <span>Weekly goal</span>
+              <span class="pl-step">
+                <button type="button" data-goal="-1" aria-label="Lower goal">−</button>
+                <b id="goal-val">3</b>
+                <button type="button" data-goal="1" aria-label="Raise goal">+</button>
+              </span>
+            </div>
+            <p class="pl-muted" id="goal-note" aria-live="polite"></p>
+          </section>
+
+          <section class="pl-panel">
+            <h2>Quick add exercise</h2>
+            <p class="pl-muted">For <b id="qa-day"></b>. Select a day header to change it.</p>
+            <input type="search" id="qa-q" class="pl-in" placeholder="Search the exercise library" aria-label="Search exercises">
+            <ul class="pl-rows" id="qa-list"></ul>
+          </section>
+
+          <section class="pl-panel">
+            <h2>Routines</h2>
+            <p class="pl-muted">Add to <b id="rt-day"></b> in one tap.</p>
+            <input type="search" id="rt-q" class="pl-in" placeholder="Search all routines" aria-label="Search routines">
+            <ul class="pl-rows pl-scroll" id="rt-list"></ul>
+            <div class="pl-tpl">
+              <button type="button" class="pl-mini" data-tpl="beginner">Fill week: Beginner</button>
+              <button type="button" class="pl-mini" data-tpl="intermediate">Fill week: Intermediate</button>
+            </div>
+          </section>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- Session editor -->
+  <dialog id="pl-editor" class="pl-dialog" aria-labelledby="ed-head">
+    <div class="dlg">
+      <div class="dlg-head"><h2 id="ed-head">Add session</h2><button type="button" data-act="close" aria-label="Close">✕</button></div>
+      <div class="ed-fields">
+        <label>Date <input type="date" id="ed-date" class="pl-in"></label>
+        <label>Time of day
+          <select id="ed-slot" class="pl-in"><option>Morning</option><option>Midday</option><option>Afternoon</option><option>Evening</option></select>
+        </label>
+        <label class="grow">Session name <input type="text" id="ed-title" class="pl-in" maxlength="60" placeholder="Optional, e.g. Leg day"></label>
+        <label id="ed-repeat-row">Repeat
+          <select id="ed-repeat" class="pl-in"><option value="1">Don’t repeat</option><option value="2">Weekly, 2 weeks</option><option value="4">Weekly, 4 weeks</option><option value="8">Weekly, 8 weeks</option></select>
+        </label>
+      </div>
+      <div class="ed-cols">
+        <div class="ed-col">
+          <div class="pl-tabs" role="tablist">
+            <button type="button" role="tab" data-tab="routines" aria-selected="true">Routines</button>
+            <button type="button" role="tab" data-tab="exercises" aria-selected="false">Exercise library</button>
+          </div>
+          <div class="ed-filters" id="ed-filters">
+            <input type="search" id="ed-q" class="pl-in" placeholder="Search routines" aria-label="Search exercises">
+            <select id="ed-cat" class="pl-in" aria-label="Category"><option value="">All categories</option></select>
+          </div>
+          <ul class="pl-rows pl-scroll" id="ed-pick"></ul>
+        </div>
+        <div class="ed-col">
+          <h3>In this session</h3>
+          <ul class="ed-sel pl-scroll" id="ed-sel"></ul>
+          <p class="pl-muted" id="ed-total"></p>
+        </div>
+      </div>
+      <p class="ed-err" id="ed-err" role="alert"></p>
+      <div class="dlg-foot">
+        <button type="button" class="pl-danger" id="ed-del" data-act="del" hidden>Delete</button>
+        <span class="grow"></span>
+        <button type="button" class="pl-ghost" data-act="close">Cancel</button>
+        <button type="button" class="pl-primary" data-act="save">Save session</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Session details -->
+  <dialog id="pl-detail" class="pl-dialog narrow" aria-labelledby="dt-title">
+    <div class="dlg">
+      <div class="dlg-head"><h2 id="dt-title"></h2><button type="button" data-act="close" aria-label="Close">✕</button></div>
+      <div id="dt-body"></div>
+      <div class="dlg-foot">
+        <button type="button" class="pl-danger" data-dt="del">Delete</button>
+        <span class="grow"></span>
+        <button type="button" class="pl-ghost" data-dt="dup">Duplicate</button>
+        <button type="button" class="pl-ghost" data-dt="edit">Edit</button>
+        <button type="button" class="pl-primary" data-dt="toggle" id="dt-toggle">Mark completed</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="pl-toast" id="pl-toast" role="status" hidden></div>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <h3>🌿 FitHome</h3>
+        <p>Your free hub for home workouts, nutrition education, and wellness tips.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="exercises.html">Home Exercises</a></li>
+          <li><a href="nutrition.html">Proper Nutrition</a></li>
+          <li><a href="meals.html">Meal Suggestions</a></li>
+          <li><a href="planner.html">Workout Planner</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Account</h4>
+        <ul>
+          <li><a href="dashboard.html">User Dashboard</a></li>
+          <li><a href="admin.html">Admin Dashboard</a></li>
+          <li><a href="wellness.html">Wellness Tips</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 FitHome. Educational platform for healthy living at home.</p>
+    </div>
+  </footer>
+
+  <script src="exercises-data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
