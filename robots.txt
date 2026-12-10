@@ -1,10 +1,8 @@
-# FitHome – robots.txt
 User-agent: *
 Allow: /
 
-# Keep private/demo areas out of search indexes
 Disallow: /admin.html
 Disallow: /dashboard.html
 
-# Sitemap (replace fithome.example.com with your real domain when live)
-Sitemap: https://fithome.example.com/sitemap.xml
+Sitemap: https://noyastronomia-kr.github.io/fithome/sitemap.xml
+
