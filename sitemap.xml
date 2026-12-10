@@ -1,39 +1,82 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
   <url>
-    <loc>https://fithome.example.com/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://noyastronomia-kr.github.io/fithome/</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://noyastronomia-kr.github.io/fithome/images/hero-home-workout-pushups-1600.webp</image:loc>
+      <image:title>Home Push-Up Workout</image:title>
+      <image:caption>Man and woman doing push-ups together in a bright home workout space</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://noyastronomia-kr.github.io/fithome/images/routine-full-body-starter-800.webp</image:loc>
+      <image:title>Full Body Starter Home Workout</image:title>
+      <image:caption>Woman doing a bodyweight squat in a living room</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://noyastronomia-kr.github.io/fithome/images/routine-core-cardio-blast-800.webp</image:loc>
+      <image:title>Core and Cardio Blast Workout</image:title>
+      <image:caption>Man doing mountain climbers on a mat</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://noyastronomia-kr.github.io/fithome/images/routine-morning-mobility-800.webp</image:loc>
+      <image:title>Morning Mobility Flow Stretching</image:title>
+      <image:caption>Woman stretching on a yoga mat in the morning light</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://noyastronomia-kr.github.io/fithome/images/overnight-oats-800.webp</image:loc>
+      <image:title>Healthy Overnight Oats Breakfast</image:title>
+      <image:caption>Overnight oats in a jar topped with fresh berries</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://noyastronomia-kr.github.io/fithome/images/chickpea-wrap-800.webp</image:loc>
+      <image:title>Healthy Chickpea Salad Wrap</image:title>
+      <image:caption>Chickpea salad wrap cut in half with fresh vegetables</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://noyastronomia-kr.github.io/fithome/images/veggie-stirfry-800.webp</image:loc>
+      <image:title>One-Pan Vegetable Stir-Fry</image:title>
+      <image:caption>One-pan vegetable stir-fry with tofu over rice</image:caption>
+    </image:image>
   </url>
+
   <url>
-    <loc>https://fithome.example.com/exercises.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://noyastronomia-kr.github.io/fithome/exercises.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
+
   <url>
-    <loc>https://fithome.example.com/meals.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://noyastronomia-kr.github.io/fithome/meals.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
   </url>
+
   <url>
-    <loc>https://fithome.example.com/nutrition.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://noyastronomia-kr.github.io/fithome/nutrition.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+
   <url>
-    <loc>https://fithome.example.com/planner.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://noyastronomia-kr.github.io/fithome/planner.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+
   <url>
-    <loc>https://fithome.example.com/wellness.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://noyastronomia-kr.github.io/fithome/wellness.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+
 </urlset>
